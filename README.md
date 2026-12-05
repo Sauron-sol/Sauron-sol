@@ -9,6 +9,8 @@ I red-team AI agents and MCP servers: authorized testing for clients, and coordi
 ### 🔬 Security research
 
 - [GHSA-9ppf-38v8-h97v](https://github.com/AmrDab/clawdcursor/security/advisories/GHSA-9ppf-38v8-h97v) — clawdcursor (MCP desktop-control server): PowerShell injection, High, fixed in 1.5.26
+- [GHSA-865q-jmwq-g7g3](https://github.com/agentgateway/agentgateway/security/advisories/GHSA-865q-jmwq-g7g3) — agentgateway (AI/MCP gateway): h2c upgrade tunnels past route policies (JWT auth, authorization), Low, fixed in 1.8.0
+- [GHSA-jpww-24cc-55hq](https://github.com/agentgateway/agentgateway/security/advisories/GHSA-jpww-24cc-55hq) — agentgateway: unbounded Prometheus labels → memory exhaustion (OOM), Low, fixed in 1.8.0
 
 ### 🚀 Main Projects
 
